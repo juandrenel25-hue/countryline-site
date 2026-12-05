@@ -13,7 +13,12 @@
     {
       "name": "CLF | Dev | AF | Bomba",
       "role": "Assistant Founder",
-      "avatar": "https://cdn.discordapp.com/avatars/1199290613699457108/26491c407b15578faf51a58b966ab29d.png?size=128"
+      "avatar": "https://cdn.discordapp.com/avatars/1199290613699457108/6ccde06db6a8783054c70cd87a2af76d.png?size=128"
+    },
+    {
+      "name": "[ CLF ] Dev | SOL | CHRIS | UTC",
+      "role": "Assistant Founder",
+      "avatar": "https://cdn.discordapp.com/avatars/1046735025623801896/40ef6945a1f7f2fc0b0e668571ef61a2.png?size=128"
     },
     {
       "name": "[ CLF ] CoS | Arthur | UTC+3",
@@ -21,14 +26,9 @@
       "avatar": "https://cdn.discordapp.com/avatars/1435845707876536420/e3fd0e342d7e856284fde88895483ec3.png?size=128"
     },
     {
-      "name": "CLF | CoS | IN_PASTA_WE_TRUST",
+      "name": "CLF | SOM  | IN_PASTA_WE_TRUST",
       "role": "Management",
-      "avatar": "https://cdn.discordapp.com/avatars/1283040017798926350/8922e15d1dc66c2de3a2b9e5f141c301.png?size=128"
-    },
-    {
-      "name": "[ CLF ] Dev | SOL | CHRIS | UTC",
-      "role": "Management",
-      "avatar": "https://cdn.discordapp.com/avatars/1046735025623801896/40ef6945a1f7f2fc0b0e668571ef61a2.png?size=128"
+      "avatar": "https://cdn.discordapp.com/avatars/1283040017798926350/983d6bf21a2defd89ed63cef4727aff9.png?size=128"
     }
   ],
   "Server Operations": [],
