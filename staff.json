@@ -41,6 +41,11 @@
   ],
   "Discord Moderation": [
     {
+      "name": "CLF | Policininkas2011 | GMT+3",
+      "role": "Discord Moderator",
+      "avatar": "https://cdn.discordapp.com/avatars/1020395887119302780/725d080002eb23e0d5973218a4744200.png?size=128"
+    },
+    {
       "name": "CLF | DSS | Wifaag | GMT+5",
       "role": "Discord Moderator",
       "avatar": "https://cdn.discordapp.com/avatars/1118537409911586868/3f2fc1d26d657b8a46ff59abd912137e.png?size=128"
@@ -59,11 +64,6 @@
       "name": "CLF | DSS | Cheappeakle",
       "role": "Discord Moderator",
       "avatar": "https://cdn.discordapp.com/avatars/1467392080631435275/36cf54aaf1c889d0aa517947fe60b4aa.png?size=128"
-    },
-    {
-      "name": "CLF | Policininkas2011 | GMT+3",
-      "role": "Discord Moderator",
-      "avatar": "https://cdn.discordapp.com/avatars/1020395887119302780/725d080002eb23e0d5973218a4744200.png?size=128"
     }
   ]
 }
